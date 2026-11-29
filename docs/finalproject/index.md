@@ -6,11 +6,29 @@
 
 **Spiral Design Process:** 
 
+The spiral design process is a risk-driven approach to solving problems in which a prototype undergoes repeated cycles, reducing risk with each iteration. This process is primarily made of four distint parts: planning, risk analysis, engineering, and evaluation. 
+
+Planning: In this phase, the objectives, requirments, and constraints are laid out for a project. 
+
+Risk Analysis: In this phase, technical and financial risks are identified and alternatives are planned out. 
+
+Engineering: In this phase, a prototype is design and built based off the requirements and risks identified in previous phases.  
+
+Evaluation: In this phase, results are reviewed for possible improvements. 
+
+To successfully use the spiral design process, a prototype will likely go be put through multiple cycles until a final product is produced. 
+
 **FDM Anisotropic:**
+
+Fused Deposition Modeling (FDM) inherently produces anisotropic parts because it prints objects layer by layer. These layers are not bonded together, making the object weak against loads parallel to the layers. This can affect the performance of the printed object depending on which way its orientated and how loads are applied. This effect can be mitigated by printing the object in a way that ensures the load will be applied perpendicular to the printed layers. In my prototype, the weight of the phone is not strong enough to deform the part when applied perpendicular to the layers. 
 
 **SLA Shrinkage:**
 
+Resin printed parts have a high accuracy, but the shrinkage from the printing process must be accounted for. Parts can shrink anywhere from 7% to 11% during the process. Unlike FDM printers, resin printers chemically bond the layers of the print, making the final object isotropic. This makes it easier to orient an object when printing. Once printed, the object must be washed in an alcohol bath and the supports must be scrapped off. 
+
 **Laser Cut Kerf:**
+
+Laser cutting kerf is the difference between the nominal dimensions and the actual dimensions of a laser cut part. To determine the kerf, you must measure the dimensions of a test strip of wood and compare it to the nominal dimensions. Once the kerf has been established, you can use it to modify the prototype dimensions so that its actual dimensions work well for the design. For my prototype, I used the kerf found in Lab 9. 
 
 ## Part 1: Rough Prototype
 
