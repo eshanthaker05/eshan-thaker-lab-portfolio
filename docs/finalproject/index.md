@@ -1,4 +1,4 @@
-# Final Project – [Topic]
+# Final Project
 
 **Objective** Solve a real world problem that you, a friend, or a family member personally experience using two of the three manufacturing processes covered during the semester. 
 
