@@ -50,6 +50,10 @@ My brother got me a phone stand to put in my car for when I need directions and 
 
 I ended up going with Problem 2: Phone Stand because it is the problem I most often deal with in my day-to-day life. Having to adjust my phone with food on my hands really annoys me and wastes my time. Another reason I chose this project is because I've actually done this project before in a previous lab, but it didn't turn out the way I wanted it to. I never got a chance to fix my mistakes and solve a problem I regularly encounter, so I decided to take this opportunity to do just that. 
 
+### Video 
+
+insert video here
+
 ### Concept Development
 
 I started by reviewing my design process from when I originally made a phone stand and analyzing what went wrong. First and foremost, I measured all the relevent dimensions of my current phone case using a caliper, unlike last time where I used a ruler to only measure the length, width, and height. Documentation of the measurements being taken using the caliper are shown below. Underneath the images is a list of the newly measured values in order of the image. 
@@ -102,13 +106,17 @@ I started by reviewing my design process from when I originally made a phone sta
 
 **Camera Slot Length (Lc):** 48.84 mm
 
-Next, I integrated the feedback I recieved to come up with new prototype. In my original design, I foolishly printed only half the base to save time on printing, but failed to realize that this would destabalize the joints and stand mechanism. I also left most of the back portion uncovered since the phone would be propped up by squares in each corner. I wanted to change this by adding a slot in which I can insert a wooden plate for maximum support while remaining lightweight. 
+Using these dimensions, I updated the dimensions of my original phone stand design from Lab 8 and fixed my mistake of removing half of the base. This was relatively easy since I just had to change the existing CAD files from the last time I designed this artifact. I also planned on laser cutting a piece of wood and inserting it into the back for extra support. I ended up changing the way I did this and will explain that later. 
 
+<img width="571" height="428" alt="IMG_3402" src="https://github.com/user-attachments/assets/b44dea35-23ff-4d05-b310-2744d7f2f6d6" />
 
+<img width="571" height="428" alt="IMG_3404" src="https://github.com/user-attachments/assets/e47ea458-6b4a-46a0-851a-89e8d07a8b0d" />
 
+The images above show the parts of the prototype being printed. 
 
-### Testing Critical Features
+<img width="513" height="287" alt="IMG_3486" src="https://github.com/user-attachments/assets/c177886c-a624-4947-8bf3-404e47fef0a4" />
 
-### Video Presentation
+This is what the artifact looked like with all the pieces laid out. The parts were attached together using snap fits with a slightly higher tolerance to allow rotational motion so that the angle of the phone could be adjusted. 
 
 ### Part 2: Optimize Prototype
+
