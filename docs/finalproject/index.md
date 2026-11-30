@@ -120,3 +120,100 @@ This is what the artifact looked like with all the pieces laid out. The parts we
 
 ### Part 2: Optimize Prototype
 
+## Feedback 
+
+insert feedback here
+
+## Refinement 
+
+I decided to completely change the design of my phone stand for a couple reasons. Firstly, it still wasn't as sturdy as I wanted it to be so that I can move it around with my phone and not break. Second, it didn't feel satisfying enough to only change a couple dimensions in the original design and call it a day. 
+
+I created the new design below based on the feedback I received, prioritizing lower costs and sturdiness of my artifact. 
+
+## Design 
+
+### Holder
+
+<img width="1415" height="775" alt="Screenshot 2026-11-23 185546" src="https://github.com/user-attachments/assets/364cb790-129b-4c97-a265-ed25468013b2" />
+
+I began by inputting all the measured values from Part I so I could parametrically model my artifact. 
+
+<img width="792" height="453" alt="Screenshot 2026-11-23 194353" src="https://github.com/user-attachments/assets/be0bc152-3d26-4774-8e70-7f8cae506530" />
+
+Using the relations tab, I modeled the holder to look like the image above. It fit the dimensions of my phone and was a fully connected base. 
+
+<img width="1017" height="515" alt="Screenshot 2026-11-23 194811" src="https://github.com/user-attachments/assets/a529f439-fe00-481e-bea2-5a86bd80f2aa" />
+
+Next, I added a small hole on the top that completely went through the material and a small hole on the bottom that only partially went through the material. This hole is where I planned on inserting a laser cut piece of wood to support the phone. I removed the four squares from my original prototype because they weren't sturdy enough. I based these dimensions on the kerf of the wood tab in Lab 8. 
+
+<img width="748" height="346" alt="Screenshot 2026-11-23 210458" src="https://github.com/user-attachments/assets/f2b33b2b-a30a-4572-80a8-78d38b7425c3" />
+
+<img width="708" height="450" alt="Screenshot 2026-11-23 210552" src="https://github.com/user-attachments/assets/d758ba7b-4f6d-4f78-9c38-a425962323b7" />
+
+Next I sketched and extruded a pin onto the side. I chose to do this because I wanted to connect all my pieces using sliding fits. Unlike my prototype, which used snap fits, I though sliding fits would be easier to model and less likely to come apart if I were to move the finished object with the phone inside. 
+
+<img width="712" height="357" alt="Screenshot 2026-11-23 210706" src="https://github.com/user-attachments/assets/b9edaf4e-694e-47bc-8fda-dfdb4bba5f35" />
+
+I then extruded the same pin onto the other side of the holder to ensure symmetry. 
+
+### Base
+
+<img width="617" height="220" alt="Screenshot 2026-11-23 220131" src="https://github.com/user-attachments/assets/7cf348ab-3587-459d-97a6-67e14d999247" />
+
+Moving on to the base, I used the previously inputted parameters to extude a rectangular piece. 
+
+<img width="487" height="505" alt="Screenshot 2026-11-23 221439" src="https://github.com/user-attachments/assets/f5de7e7a-4ac5-4a9e-9942-f43fc1aae211" />
+
+Next, I cut away material from the piece so that the pins of the holder can slide into place. 
+
+<img width="720" height="451" alt="Screenshot 2026-11-23 221503" src="https://github.com/user-attachments/assets/1c64048b-fdab-4928-8fdf-b0719e9954b9" />
+
+Then I raised the height of the two ends so that when the holder rotates, it doesn't get caught on the base itself. 
+
+<img width="625" height="332" alt="Screenshot 2026-11-23 221543" src="https://github.com/user-attachments/assets/7bfd9e62-0098-4d68-a100-be0de4aa27a3" />
+
+I also added smoothed the edges of the female sliding part to make it easier to fit the holder in.
+
+<img width="767" height="442" alt="Screenshot 2026-11-23 230429" src="https://github.com/user-attachments/assets/bd3a7e57-3da3-4a1d-993b-5bb637dfc4c1" />
+
+Next, I extruded a part from the center based on the calculations shown in concept development. I wanted the angle the phone makes to be around 45 degrees. 
+
+<img width="861" height="466" alt="Screenshot 2026-11-23 231523" src="https://github.com/user-attachments/assets/8541f3e5-bffc-439c-8118-3fdeec059755" />
+
+Then, I added pins to the sides of the extruded part with dimensions identical to those on the holder for simplicity's sake. This is where I planned on attaching the arm to the base. 
+
+### Arm
+
+<img width="310" height="435" alt="Screenshot 2026-11-23 235423" src="https://github.com/user-attachments/assets/f95591d4-a98d-425a-b399-17d02eab364c" />
+
+Moving on to the arm, I extruded a rectangle as shown above. 
+
+<img width="351" height="292" alt="Screenshot 2026-11-24 001531" src="https://github.com/user-attachments/assets/15553506-d5ca-44eb-8060-0898209fd992" />
+
+<img width="640" height="530" alt="Screenshot 2026-11-24 001649" src="https://github.com/user-attachments/assets/63fc877e-cc70-426e-910d-8b1e91215b6e" />
+
+Based on the dimensions of the pins on the base, I sketched and extruded two parts on the arm. 
+
+<img width="557" height="401" alt="Screenshot 2026-11-24 002610" src="https://github.com/user-attachments/assets/6daba0a5-475c-4415-82e2-f652da19ff02" />
+
+On these parts, I cut away the area where the pins were going to slide into. I made sure to smoothen the edges to not only make it easier to slide, but also make the printing process quicker and easier. 
+
+<img width="615" height="576" alt="Screenshot 2026-11-24 004228" src="https://github.com/user-attachments/assets/fad9e7d4-3d48-4382-9298-ca141a22ae37" />
+
+Lastly, I added a part on the top of the arm where the holder is meant to rest. 
+
+
+
+## Final Video 
+
+
+
+
+
+
+
+
+
+
+
+
