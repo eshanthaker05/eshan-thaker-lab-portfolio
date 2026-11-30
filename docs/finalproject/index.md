@@ -118,7 +118,7 @@ The images above show the parts of the prototype being printed.
 
 This is what the artifact looked like with all the pieces laid out. The parts were attached together using snap fits with a slightly higher tolerance to allow rotational motion so that the angle of the phone could be adjusted. 
 
-### Part 2: Optimize Prototype
+## Part 2: Optimize Prototype
 
 ## Feedback 
 
