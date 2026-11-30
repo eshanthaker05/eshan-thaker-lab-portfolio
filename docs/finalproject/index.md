@@ -120,19 +120,19 @@ This is what the artifact looked like with all the pieces laid out. The parts we
 
 ## Part 2: Optimize Prototype
 
-## Feedback 
+### Feedback 
 
 insert feedback here
 
-## Refinement 
+### Refinement 
 
 I decided to completely change the design of my phone stand for a couple reasons. Firstly, it still wasn't as sturdy as I wanted it to be so that I can move it around with my phone and not break. Second, it didn't feel satisfying enough to only change a couple dimensions in the original design and call it a day. 
 
 I created the new design below based on the feedback I received, prioritizing lower costs and sturdiness of my artifact. 
 
-## Design 
+### Design 
 
-### Holder
+**Holder**
 
 <img width="1415" height="775" alt="Screenshot 2026-11-23 185546" src="https://github.com/user-attachments/assets/364cb790-129b-4c97-a265-ed25468013b2" />
 
@@ -156,7 +156,7 @@ Next I sketched and extruded a pin onto the side. I chose to do this because I w
 
 I then extruded the same pin onto the other side of the holder to ensure symmetry. 
 
-### Base
+**Base**
 
 <img width="617" height="220" alt="Screenshot 2026-11-23 220131" src="https://github.com/user-attachments/assets/7cf348ab-3587-459d-97a6-67e14d999247" />
 
@@ -182,7 +182,7 @@ Next, I extruded a part from the center based on the calculations shown in conce
 
 Then, I added pins to the sides of the extruded part with dimensions identical to those on the holder for simplicity's sake. This is where I planned on attaching the arm to the base. 
 
-### Arm
+**Arm**
 
 <img width="310" height="435" alt="Screenshot 2026-11-23 235423" src="https://github.com/user-attachments/assets/f95591d4-a98d-425a-b399-17d02eab364c" />
 
