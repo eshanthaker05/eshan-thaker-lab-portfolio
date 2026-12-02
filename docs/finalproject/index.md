@@ -133,7 +133,17 @@ This is what the artifact looked like with all the pieces laid out. The parts we
 
 ### Feedback 
 
-Unfortunately, I was unable to make it to class the day we did peer evaluations, so I obtained my feedback outside of class using the feedback questions posted on Canvas. 
+Unfortunately, I was unable to make it to class the day we did peer evaluations, so I obtained my feedback outside of class using the feedback questions posted on Canvas. The responses to those questions are listed below. 
+
+**Clarity:** Yes, its easy to tell what the product is meant for. 
+
+**Functionality:** Proposed solution seems practical, but tolerances need to be tigher. 
+
+**Creativity:** Creative aspect can be improved (maybe by allowing user to adjust angle of phone).
+
+**User Experience:** Product is hard to move around without breaking it 
+
+**Iteration Focus:** Focus on improving sturdiness and its ability to be moved without breaking
 
 ### Refinement 
 
