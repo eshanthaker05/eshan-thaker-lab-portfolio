@@ -52,7 +52,16 @@ I ended up going with Problem 2: Phone Stand because it is the problem I most of
 
 ### Video 
 
-insert video here
+<iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/px_y6frDd-4"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
 
 ### Concept Development
 
@@ -131,6 +140,14 @@ I decided to completely change the design of my phone stand for a couple reasons
 I created the new design below based on the feedback I received, prioritizing lower costs and sturdiness of my artifact. 
 
 ### Refinement 
+
+**Sketches**
+
+<img width="1518" height="1939" alt="IMG_0040" src="https://github.com/user-attachments/assets/a799ea3d-d5e5-4faf-bde3-1f7e60588188" />
+
+<img width="1520" height="1968" alt="IMG_0041" src="https://github.com/user-attachments/assets/e33729ca-6c25-4c88-a35a-5310d7749e1e" />
+
+I modified the original sketches of my artifact and color coded each part. I also calculated a rough estimate of the angle of tilt of the phone, based on the lengths of each part. 
 
 **Holder**
 
