@@ -130,7 +130,7 @@ I decided to completely change the design of my phone stand for a couple reasons
 
 I created the new design below based on the feedback I received, prioritizing lower costs and sturdiness of my artifact. 
 
-### Design 
+### Refinement 
 
 **Holder**
 
@@ -202,6 +202,22 @@ On these parts, I cut away the area where the pins were going to slide into. I m
 
 Lastly, I added a part on the top of the arm where the holder is meant to rest. 
 
+
+<img width="5712" height="4284" alt="IMG_3400" src="https://github.com/user-attachments/assets/6ec8a2f6-a916-4b17-a0de-0e59101bd8d9" />
+
+<img width="5712" height="4284" alt="IMG_3394" src="https://github.com/user-attachments/assets/5bde9b19-c3c3-4917-8c31-aa7e98f0365b" />
+
+<img width="5712" height="4284" alt="IMG_3391" src="https://github.com/user-attachments/assets/058b7d0f-dacc-445e-b438-b614c46f9cde" />
+
+<img width="4284" height="5712" alt="IMG_3408" src="https://github.com/user-attachments/assets/43de4da1-f054-49fd-b4c9-075f35bd9f5b" />
+
+I printed the newly designed parts and laser cut the phone back support. 
+
+<img width="5712" height="4284" alt="IMG_3410" src="https://github.com/user-attachments/assets/f77a6e25-a7ee-4d84-9068-79f23d6a4b1b" />
+
+<img width="5712" height="4284" alt="IMG_3409" src="https://github.com/user-attachments/assets/9639b7e7-9162-415d-ac08-6e6107168982" />
+
+I laid out my parts, then assembled them as seen in the images above. My phone case fit snugly into the holder and the sliding fits provided extra support while still allowing the holder to rotate. 
 
 
 ## Final Video 
