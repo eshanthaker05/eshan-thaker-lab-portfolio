@@ -115,7 +115,9 @@ I started by reviewing my design process from when I originally made a phone sta
 
 **Camera Slot Length (Lc):** 48.84 mm
 
-Using these dimensions, I updated the dimensions of my original phone stand design from Lab 8 and fixed my mistake of removing half of the base. This was relatively easy since I just had to change the existing CAD files from the last time I designed this artifact. I also planned on laser cutting a piece of wood and inserting it into the back for extra support. I ended up changing the way I did this and will explain that later. 
+<img width="1535" height="1969" alt="IMG_0042" src="https://github.com/user-attachments/assets/b799ac3e-dc08-4943-903e-2c572f429e8e" />
+
+Using these dimensions, I updated the dimensions of my original phone stand sketches from Lab 8 (shown above) and fixed my mistake of removing half of the base. This was relatively easy since I just had to change the existing CAD files from the last time I designed this artifact. I also planned on laser cutting a piece of wood and inserting it into the back for extra support. I ended up changing the way I did this and will explain that later. 
 
 <img width="571" height="428" alt="IMG_3402" src="https://github.com/user-attachments/assets/b44dea35-23ff-4d05-b310-2744d7f2f6d6" />
 
@@ -137,9 +139,7 @@ insert feedback here
 
 I decided to completely change the design of my phone stand for a couple reasons. Firstly, it still wasn't as sturdy as I wanted it to be so that I can move it around with my phone and not break. Second, it didn't feel satisfying enough to only change a couple dimensions in the original design and call it a day. 
 
-I created the new design below based on the feedback I received, prioritizing lower costs and sturdiness of my artifact. 
-
-### Refinement 
+I created the new design below based on the feedback I received, prioritizing lower costs and sturdiness of my artifact.  
 
 **Sketches**
 
@@ -236,8 +236,24 @@ I printed the newly designed parts and laser cut the phone back support.
 
 I laid out my parts, then assembled them as seen in the images above. My phone case fit snugly into the holder and the sliding fits provided extra support while still allowing the holder to rotate. 
 
+### CAD Files 
+
+[Base](https://drive.google.com/file/d/1FIBCXIehM6D7TiL3zaYhxOGNF1-tI8vp/view?usp=sharing)
+
+
 
 ## Final Video 
+
+<iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/S2O4CRXRkQM"
+  title="YouTube video player"
+  frameborder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+  referrerpolicy="strict-origin-when-cross-origin"
+  allowfullscreen>
+</iframe>
 
 
 
