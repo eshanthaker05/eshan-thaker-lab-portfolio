@@ -133,7 +133,7 @@ This is what the artifact looked like with all the pieces laid out. The parts we
 
 ### Feedback 
 
-insert feedback here
+Unfortunately, I was unable to make it to class the day we did peer evaluations, so I obtained my feedback outside of class using the feedback questions posted on Canvas. 
 
 ### Refinement 
 
