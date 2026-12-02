@@ -240,8 +240,6 @@ I laid out my parts, then assembled them as seen in the images above. My phone c
 
 [Base](https://drive.google.com/file/d/1FIBCXIehM6D7TiL3zaYhxOGNF1-tI8vp/view?usp=sharing)
 
-
-
 ## Final Video 
 
 <iframe
@@ -254,6 +252,16 @@ I laid out my parts, then assembled them as seen in the images above. My phone c
   referrerpolicy="strict-origin-when-cross-origin"
   allowfullscreen>
 </iframe>
+
+## One-Slide Presentation 
+
+<img width="975" height="548" alt="Screenshot 2026-12-02 153120" src="https://github.com/user-attachments/assets/64985a2b-9ce0-4400-8b2c-003d4398ba08" />
+
+## Lessons Learned 
+
+This project was a culmination of the skills I learned throughout this semester. I learned how to use the FDM printer and the laser cutter in tandem to solve a problem. Specifically, I learned to factor in the kerf length when calculating the dimensions of the FDM printed parts. 
+
+**Total Time Spent:** 7 hours 
 
 
 
